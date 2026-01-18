@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "toolkin",
+	"version": "1.0.0",
+	"name": "Toolkin",
+	"description": "Herramientas y armas que aprenden con el uso",
+	"authors": [
+		"Tai"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/toolkin/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.toolkin.Toolkin"
+		],
+		"client": [
+			"dev.toolkin.ToolkinClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"entrypoints": {
+		"main": [
+			"dev.toolkin.Toolkin"
+		],
+		"client": [
+			"dev.toolkin.client.ToolkinClient"
+		]
+	}
+}
